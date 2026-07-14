@@ -1,0 +1,173 @@
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+GITHUB SETUP INSTRUCTIONS — COPY & PASTE THESE COMMANDS
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+
+STEP 1: CREATE REPOSITORY ON GITHUB
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+1. Go to GitHub.com and log in to your account
+2. Click the "+" icon (top right) → "New repository"
+3. Name it: grc-portfolio
+4. Description: "GRC Portfolio | Healthcare Automation Architect | Compliance-First Design"
+5. Set to PUBLIC (so recruiter can view)
+6. DO NOT initialize with README (we already have one)
+7. Click "Create repository"
+
+You should see: "Quick setup — if you've done this kind of thing before"
+Copy the repository URL (looks like): https://github.com/[your-username]/grc-portfolio.git
+
+
+STEP 2: PREPARE LOCAL FILES (ONE TIME)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+First, navigate to your portfolio folder on your computer.
+
+For Windows:
+- Open Command Prompt (Win + R, type "cmd", press Enter)
+- Type: cd Desktop (or wherever your portfolio folder is)
+- Type: cd grc-portfolio (the folder with all your portfolio files)
+
+For Mac/Linux:
+- Open Terminal
+- Type: cd ~/Desktop/grc-portfolio (or path to your portfolio folder)
+
+
+STEP 3: INITIALIZE GIT & PUSH TO GITHUB (COPY & PASTE)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+Once you're in your portfolio folder, paste these commands one at a time into your terminal/command prompt:
+
+COMMAND 1:
+git init
+
+COMMAND 2:
+git add .
+
+COMMAND 3:
+git commit -m "Initial commit: GRC Portfolio — Healthcare Automation Architect"
+
+COMMAND 4:
+git branch -M main
+
+COMMAND 5 (IMPORTANT: Replace [your-username] and [your-repo] with your GitHub info):
+git remote add origin https://github.com/[your-username]/grc-portfolio.git
+
+Example (if your GitHub username is "gregguillet"):
+git remote add origin https://github.com/gregguillet/grc-portfolio.git
+
+COMMAND 6:
+git push -u origin main
+
+If Git asks for credentials, enter your GitHub username and password (or use GitHub token if you have 2FA enabled).
+
+
+✓ DONE! Your portfolio is now on GitHub.
+
+
+STEP 4: ENABLE GITHUB PAGES (LIVE URL)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+1. Go to your GitHub repo (https://github.com/[your-username]/grc-portfolio)
+2. Click "Settings" (top right)
+3. On the left menu, click "Pages"
+4. Under "Source," select "Deploy from a branch"
+5. Select branch: "main"
+6. Select folder: "/ (root)"
+7. Click "Save"
+
+GitHub will show: "Your site is live at: https://[your-username].github.io/grc-portfolio/"
+
+Wait 1-2 minutes, then visit that URL. Your index.html will be live!
+
+
+STEP 5: GET YOUR PORTFOLIO URL (FOR RECRUITERS)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+Your live portfolio URL:
+https://[your-username].github.io/grc-portfolio/
+
+Example (if username is gregguillet):
+https://gregguillet.github.io/grc-portfolio/
+
+→ Share this URL with recruiters!
+
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+EXAMPLE: FULL WALKTHROUGH (If your GitHub username is "gregguillet")
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+
+1. Create repo on GitHub.com:
+   - Name: grc-portfolio
+   - Description: GRC Portfolio | Healthcare Automation Architect
+   - Public
+   - Get URL: https://github.com/gregguillet/grc-portfolio.git
+
+2. In terminal (from portfolio folder):
+   git init
+   git add .
+   git commit -m "Initial commit: GRC Portfolio — Healthcare Automation Architect"
+   git branch -M main
+   git remote add origin https://github.com/gregguillet/grc-portfolio.git
+   git push -u origin main
+
+3. Enable GitHub Pages:
+   - Repo Settings → Pages
+   - Source: main branch, /root folder
+   - Save
+   - Wait 1-2 minutes
+
+4. Your live URL:
+   https://gregguillet.github.io/grc-portfolio/
+
+5. Share with recruiters:
+   Subject: "GRC Analyst Portfolio — Compliance-First Automation"
+   "Check out my portfolio: https://gregguillet.github.io/grc-portfolio/"
+
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+
+"Command not found: git"
+→ You need to install Git: https://git-scm.com/
+
+"remote rejected"
+→ Check that your repo URL is correct (copy from GitHub)
+
+"GitHub Pages not showing my site"
+→ Wait 2-3 minutes, then refresh the page
+→ Check that Settings → Pages shows "Your site is live at..."
+
+"index.html is showing code, not rendered page"
+→ You're probably viewing the raw file, not through GitHub Pages
+→ Make sure you visit: https://[username].github.io/grc-portfolio/
+→ NOT: https://github.com/[username]/grc-portfolio/blob/main/index.html
+
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+ONCE IT'S LIVE
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+
+✓ Portfolio URL: https://gregguillet.github.io/grc-portfolio/
+
+Use this URL in:
+- LinkedIn profile (About section)
+- Email to recruiters
+- Job applications
+- Cover letters
+- Interview follow-ups
+
+Share with GRC recruiters:
+"Check out my GRC portfolio — 4 detailed case studies showing compliance-first automation design:
+https://gregguillet.github.io/grc-portfolio/"
+
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+NEED HELP?
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+
+If you get stuck on any step:
+1. Google the error message (99% chance someone has solved it)
+2. GitHub has good docs: https://docs.github.com/
+3. Reach out: guilletgregory@gmail.com
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
